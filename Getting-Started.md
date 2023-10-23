@@ -1,17 +1,52 @@
 # Set up your gradle Architectury project
 
 ## Repositories
-### GroovyDLS
+#### GroovyDLS
 ```gradle
 repositories {
     maven {
-        url = "https://api.modrinth.com/maven"
+        url = "..."
     }
 }
 ```
-### KotlinDLS
+#### KotlinDLS
 ```gradle
 repositories {
-    maven(url = "https://api.modrinth.com/maven")
+    maven(url = "...")
+}
+```
+
+## Dependencies
+### Common
+#### GroovyDLS
+```gradle
+...
+```
+#### KotlinDLS
+```
+dependencies {
+    modApi("dev.tonimatas:mythlib-common:VERSION")
+}
+```
+### Fabric
+#### GroovyDLS
+```gradle
+...
+```
+#### KotlinDLS
+```
+dependencies {
+    modApi("dev.tonimatas:mythlib-fabric:VERSION")
+}
+```
+### Forge
+#### GroovyDLS
+```gradle
+...
+```
+#### KotlinDLS
+```
+dependencies {
+    modApi("dev.tonimatas:mythlib-forge:VERSION")
 }
 ```
